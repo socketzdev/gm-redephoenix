@@ -114632,7 +114632,7 @@ RP::ObjetoAcessorio(Objid)
 	{
 		new nome[MAX_PLAYER_NAME];
 		GetPlayerName(playerid, nome, sizeof(nome));
-		if(strcmp(nome, "wh0rty", true) != 0 && strcmp(nome, "SteK", true) != 0)
+		if(strcmp(nome, "jdkDollar", true) != 0 && strcmp(nome, "Yoshii", true) != 0)
 			return SendClientMessage(playerid, 0xFF0000FF, "Acesso negado.");
 
 		if(PlayerInfo[playerid][pAdmin] == 1342)
