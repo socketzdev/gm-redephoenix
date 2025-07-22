@@ -1,0 +1,116 @@
+.phoenix-alert-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    pointer-events: none;
+}
+
+.phoenix-alert {
+    background: #23222a;
+    border-radius: 12px;
+    padding: 16px;
+    min-width: 300px;
+    max-width: 450px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    transform: translateX(120%);
+    transition: transform 0.3s ease;
+    pointer-events: all;
+    border-left: 4px solid;
+}
+
+.phoenix-alert.show {
+    transform: translateX(0);
+}
+
+.phoenix-alert.success {
+    border-color: #4CAF50;
+}
+
+.phoenix-alert.error {
+    border-color: #971aeb;
+}
+
+.phoenix-alert.info {
+    border-color: #2196F3;
+}
+
+.phoenix-alert.warning {
+    border-color: #FFC107;
+}
+
+.phoenix-alert-icon {
+    font-size: 24px;
+    line-height: 1;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.phoenix-alert.success .phoenix-alert-icon {
+    color: #4CAF50;
+}
+
+.phoenix-alert.error .phoenix-alert-icon {
+    color: #971aeb;
+}
+
+.phoenix-alert.info .phoenix-alert-icon {
+    color: #2196F3;
+}
+
+.phoenix-alert.warning .phoenix-alert-icon {
+    color: #FFC107;
+}
+
+.phoenix-alert-content {
+    flex: 1;
+}
+
+.phoenix-alert-title {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+}
+
+.phoenix-alert-message {
+    color: #bdbdbd;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.phoenix-alert-close {
+    color: #bdbdbd;
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+}
+
+.phoenix-alert-close:hover {
+    color: #fff;
+}
+
+.phoenix-alert.fade-out {
+    opacity: 0;
+    transform: translateX(120%);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+} 

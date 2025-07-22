@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile of 'gamemodes/grandlarc.amx'</title>
+  <meta charset="UTF-8">
+
+  <script type="text/javascript">
+    var intComparator = function(a, b) { 
+      return parseInt(a) - parseInt(b); 
+    };
+    var floatComparator = function(a, b) { 
+      return parseFloat(a) - parseFloat(b); 
+    };
+    var stringComparator = function(a, b) {
+      return String(a).localeCompare(b);
+    };
+
+    function sort(table, colIndex, reverseOrder) {
+      var tbody = table.tBodies[0];
+      var rows = Array.prototype.slice.call(tbody.getElementsByTagName('tr'));
+
+      for (var i = 0; i < rows.length; i++) {
+        var row = rows[i];
+        var value = row.cells[colIndex].innerHTML;
+        var comparator;
+        if (/^[0-9]+/.test(value)) {
+          comparator = intComparator;
+        } else if (/^[0-9.]+/.test(value)) {
+          comparator = floatComparator;
+        } else {
+          comparator = stringComparator;
+        }
+        var sign = reverseOrder ? -1 : 1;
+        for (var j = 0; j < i; j++) {
+          var otherRow = rows[j];
+          var otherValue = otherRow.cells[colIndex].innerHTML;
+          if (sign * comparator(value, otherValue) < 0) {
+            tbody.removeChild(row);
+            rows.splice(i, 1);
+            tbody.insertBefore(row, otherRow);
+            rows.splice(j, 0, row);
+            break;
+          }
+        }
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      var asc = {};
+      var table = document.getElementById('data');
+      var headRows = table.tHead.getElementsByTagName('tr');
+
+      for (var i = 0; i < headRows.length; i++) {
+        var row = headRows[i];
+        for (var j = 0; j < row.cells.length; j++) {
+          var cell = row.cells[j];
+          var arrow = document.createElement('span');
+          arrow.className = 'sort-direction';
+          cell.appendChild(arrow);
+          cell.style.cursor = 'pointer';
+          (function(cell, arrow) {
+            var colIndex = cell.dataset.sortIndex;
+            cell.addEventListener('click', function() {
+              sort(table, colIndex, !!asc[colIndex]);
+              for (var i = 0; i < headRows.length; i++) {
+                var row = headRows[i];
+                for (var j = 0; j < row.cells.length; j++) {
+                  var arrows = 
+                    row.cells[j].getElementsByClassName('sort-direction');
+                  for (var k = 0; k < arrows.length; k++) {
+                    arrows[k].style.display = 'none';
+                  }
+                }
+              }
+              arrow.innerHTML = asc[colIndex] ? '&#9660;' : '&#9650;';
+              arrow.style.display = 'inline';
+              asc[colIndex] = !asc[colIndex];
+            });
+          })(cell, arrow);
+        }
+      }
+    });
+  </script>
+  <style type="text/css">
+    * {
+      font-family: sans-serif;
+    }
+    table {
+      margin: 30px auto;
+    }
+    table, th, td {
+      border: 1px solid #505050;
+      border-collapse: collapse;
+      padding: 7px 10px;
+    }
+    th {
+      color: white;
+      background-color: #505050;
+      border: 1px solid #707070;
+    }
+    td {
+      border: 1px solid #d8d8d8;
+      font-family: 'Source Code Pro', Consolas, "DejaVu Sans Mono", "Courier New", Monospace;
+    }
+    td.numeric {
+      text-align: right;
+    }
+    tbody tr:nth-child(odd) {
+      background-color: #f0f0f0;
+    }
+    tbody tr:hover {
+      background-color: #c0e3eb;
+    }
+  </style>
+</head>
+
+<body>
+  <table id="meta">
+    <thead>
+      <tr>
+        <th colspan="2">Meta</th>
+      </tr>
+    </thead>
+    <tbody>      <tr>
+        <td>Date</td>
+        <td>Sat May  6 04:45:10 2023</td>
+      </tr>
+      <tr>
+        <td>Duration</td>
+        <td>00:00:01</td>
+      </tr>
+</tbody>
+  </table>
+  <table id="data" class="tablesorter">
+    <thead>
+      <tr>
+        <th rowspan="2" data-sort-index="0">Type</th>
+        <th rowspan="2" data-sort-index="1">Name</th>
+        <th rowspan="2" data-sort-index="2">Calls</th>
+        <th colspan="4" data-sort-index="3" class="group">Self Time</th>
+        <th colspan="4" data-sort-index="7" class="group">Total Time</th>
+      </tr>
+      <tr>
+        <th data-sort-index="3">%</th>
+        <th data-sort-index="4">Overall</th>
+        <th data-sort-index="5">Average</th>
+        <th data-sort-index="6">Worst</th>
+        <th data-sort-index="7">%</th>
+        <th data-sort-index="8">Overall</th>
+        <th data-sort-index="9">Average</th>
+        <th data-sort-index="10">Worst</th>
+      </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>native</td>
+      <td>printf</td>
+      <td class="numeric">5</td>
+      <td class="numeric">81.41%</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">44.88%</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+    </tr>
+    <tr>
+      <td>public</td>
+      <td>OnFilterScriptInit</td>
+      <td class="numeric">1</td>
+      <td class="numeric">16.79%</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">54.13%</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.1</td>
+      <td class="numeric">0.1</td>
+    </tr>
+    <tr>
+      <td>public</td>
+      <td>OnFilterScriptExit</td>
+      <td class="numeric">1</td>
+      <td class="numeric">1.81%</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">1.00%</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+      <td class="numeric">0.0</td>
+    </tr>
+    </tbody>
+  </table>
+</body>
+</html>

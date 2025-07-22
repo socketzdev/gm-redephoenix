@@ -1,0 +1,1 @@
+// Arquivo limpo: logger visual removido conforme solicitado. 

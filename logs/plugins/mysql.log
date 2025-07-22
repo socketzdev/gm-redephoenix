@@ -1,0 +1,778 @@
+[30/05/2025 03:45:33] [WARNING] mysql_connect: no password specified
+[30/05/2025 03:45:33] [WARNING] mysql_connect: no password specified
+[30/05/2025 03:45:33] [WARNING] mysql_connect: no password specified
+[30/05/2025 03:45:34] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 03:45:34] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 03:51:07] [WARNING] mysql_connect: no password specified
+[30/05/2025 03:51:07] [WARNING] mysql_connect: no password specified
+[30/05/2025 03:51:07] [WARNING] mysql_connect: no password specified
+[30/05/2025 03:51:08] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 03:51:08] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 04:16:19] [WARNING] mysql_connect: no password specified
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 1;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [WARNING] mysql_connect: no password specified
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 1;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 2;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 2;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 3;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 3;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 4;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 4;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 5;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 5;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 6;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 6;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 7;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 7;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 8;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 8;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 9;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 9;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 10;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 10;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 11;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 11;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 12;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 12;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 13;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 13;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 14;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 14;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 15;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 15;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [WARNING] mysql_connect: no password specified
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 16;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 16;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 17;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 17;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 18;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 18;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 19;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 19;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 20;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 20;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 21;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 21;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 22;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 22;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 23;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 23;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 24;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 24;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 25;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 25;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `org_id` FROM `organizacoes` WHERE `org_id` = 26;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:19] [ERROR] error #1146 while executing query "SELECT `bl_org_id` FROM `org_blacklist` WHERE `bl_org_id` = 26;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `stuff`;": Table 'database.stuff' doesn't exist
+[30/05/2025 04:16:20] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `atividade_nick`, `atividade_time` FROM `atividades` WHERE `atividade_login` = 150 ORDER BY `atividade_time` DESC LIMIT 50;": Table 'database.atividades' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Level` FROM `players` ORDER BY `Level` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `equipe_admins`;": Table 'database.equipe_admins' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `HorasJogadas` FROM `players` ORDER BY `HorasJogadas` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `equipe_helpers`;": Table 'database.equipe_helpers' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Kills` FROM `players` ORDER BY `Kills` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Deaths` FROM `players` ORDER BY `Deaths` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `equipe_locutores`;": Table 'database.equipe_locutores' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, (`Dinheiro`+`Conta`) AS valor_total FROM `players` ORDER BY valor_total DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Ouros` FROM `players` ORDER BY `Ouros` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `equipe_youtubers`;": Table 'database.equipe_youtubers' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Crimes` FROM `players` ORDER BY `Crimes` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, (`Materiais`+`sMats`) AS valor_total FROM `players` ORDER BY valor_total DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Cocaina` FROM `players` ORDER BY `Cocaina` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `sistemas`;": Table 'database.sistemas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Maconha` FROM `players` ORDER BY `Maconha` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `mapas`;": Table 'database.mapas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `LSD` FROM `players` ORDER BY `LSD` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Crack` FROM `players` ORDER BY `Crack` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `DuvidaMensagens` FROM `players` ORDER BY `DuvidaMensagens` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `territorios`;": Table 'database.territorios' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Cacador` FROM `players` ORDER BY `Cacador` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Carcereiro` FROM `players` ORDER BY `Carcereiro` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Pichador` FROM `players` ORDER BY `Pichador` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `pichacoes`;": Table 'database.pichacoes' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Winner` FROM `players` ORDER BY `Winner` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `roubos`;": Table 'database.roubos' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Dominador` FROM `players` ORDER BY `Dominador` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `loja`;": Table 'database.loja' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Ladrao` FROM `players` ORDER BY `Ladrao` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `RoubosEvitados` FROM `players` ORDER BY `RoubosEvitados` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `impostos`;": Table 'database.impostos' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Apagador` FROM `players` ORDER BY `Apagador` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Incendiador` FROM `players` ORDER BY `Incendiador` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `anuncios_moedas`": Table 'database.anuncios_moedas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `AtiradorElite` FROM `players` ORDER BY `AtiradorElite` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Atendimentos` FROM `players` ORDER BY `Atendimentos` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `anuncios_itens`": Table 'database.anuncios_itens' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Multas` FROM `players` ORDER BY `Multas` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `RouboCarro` FROM `players` ORDER BY `RouboCarro` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `rank`;": Table 'database.rank' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Traficante` FROM `players` ORDER BY `Traficante` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Lavagens` FROM `players` ORDER BY `Lavagens` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `rifas`;": Table 'database.rifas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Presao` FROM `players` ORDER BY `Presao` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Pontuacao_SDC` FROM `players` ORDER BY `Pontuacao_SDC` DESC LIMIT 10;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `CarrosDesmanchados` FROM `players` ORDER BY `CarrosDesmanchados` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `grafites`;": Table 'database.grafites' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Rounds` FROM `players` ORDER BY `Rounds` DESC LIMIT 50;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Pontuacao_Paraquedismo` FROM `players` ORDER BY `Pontuacao_Paraquedismo` DESC LIMIT 10;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `portoes`;": Table 'database.portoes' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Pontuacao_Stunts` FROM `players` ORDER BY `Pontuacao_Stunts` DESC LIMIT 10;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `objetos`;": Table 'database.objetos' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `caixas`;": Table 'database.caixas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT `Nick`, `Pontuacao_Parkour` FROM `players` ORDER BY `Pontuacao_Parkour` DESC LIMIT 10;": Table 'database.players' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `baus`;": Table 'database.baus' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `maconhas`;": Table 'database.maconhas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `casas`;": Table 'database.casas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `empresas`;": Table 'database.empresas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `sempresas`;": Table 'database.sempresas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `fazendas`;": Table 'database.fazendas' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `organizacoes`;": Table 'database.organizacoes' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `org_blacklist`;": Table 'database.org_blacklist' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `apreendidos`;": Table 'database.apreendidos' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `desmanches`;": Table 'database.desmanches' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "SELECT * FROM `familias`;": Table 'database.familias' doesn't exist
+[30/05/2025 04:16:20] [ERROR] error #1146 while executing query "UPDATE `players` SET `Logado` = 0;": Table 'database.players' doesn't exist
+[30/05/2025 04:32:27] [WARNING] mysql_connect: no password specified
+[30/05/2025 04:32:27] [WARNING] mysql_connect: no password specified
+[30/05/2025 04:32:27] [WARNING] mysql_connect: no password specified
+[30/05/2025 04:32:28] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 04:32:28] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 16:01:20] [WARNING] mysql_connect: no password specified
+[30/05/2025 16:01:20] [WARNING] mysql_connect: no password specified
+[30/05/2025 16:01:20] [WARNING] mysql_connect: no password specified
+[30/05/2025 16:01:20] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 16:01:20] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 16:08:20] [ERROR] error #2013 while executing query "UPDATE `fazendas` SET `fazenda_cofre` = 15098593 WHERE `fazenda_id` = 1;": Lost connection to MySQL server during query
+[30/05/2025 16:08:24] [ERROR] error #2002 while executing query "SELECT `fazenda_id` FROM `fazendas` WHERE `fazenda_id` = 1;": Can't connect to MySQL server on 'localhost' (10061)
+[30/05/2025 16:34:59] [WARNING] mysql_connect: no password specified
+[30/05/2025 16:34:59] [WARNING] mysql_connect: no password specified
+[30/05/2025 16:34:59] [WARNING] mysql_connect: no password specified
+[30/05/2025 16:35:01] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 16:35:01] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 17:19:33] [WARNING] mysql_connect: no password specified
+[30/05/2025 17:19:33] [WARNING] mysql_connect: no password specified
+[30/05/2025 17:19:33] [WARNING] mysql_connect: no password specified
+[30/05/2025 17:19:35] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 17:19:35] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 17:36:29] [WARNING] mysql_connect: no password specified
+[30/05/2025 17:36:29] [WARNING] mysql_connect: no password specified
+[30/05/2025 17:36:29] [WARNING] mysql_connect: no password specified
+[30/05/2025 17:36:29] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 17:36:29] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 19:56:15] [WARNING] mysql_connect: no password specified
+[30/05/2025 19:56:15] [WARNING] mysql_connect: no password specified
+[30/05/2025 19:56:15] [WARNING] mysql_connect: no password specified
+[30/05/2025 19:56:16] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 19:56:16] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 20:15:30] [WARNING] mysql_connect: no password specified
+[30/05/2025 20:15:30] [WARNING] mysql_connect: no password specified
+[30/05/2025 20:15:30] [WARNING] mysql_connect: no password specified
+[30/05/2025 20:15:30] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 20:15:30] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 20:17:49] [WARNING] mysql_connect: no password specified
+[30/05/2025 20:17:49] [WARNING] mysql_connect: no password specified
+[30/05/2025 20:17:49] [WARNING] mysql_connect: no password specified
+[30/05/2025 20:17:50] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 20:17:50] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/05/2025 23:36:57] [WARNING] mysql_connect: no password specified
+[30/05/2025 23:36:57] [WARNING] mysql_connect: no password specified
+[30/05/2025 23:36:57] [WARNING] mysql_connect: no password specified
+[30/05/2025 23:36:57] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/05/2025 23:36:57] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 00:04:27] [WARNING] mysql_connect: no password specified
+[31/05/2025 00:04:27] [WARNING] mysql_connect: no password specified
+[31/05/2025 00:04:27] [WARNING] mysql_connect: no password specified
+[31/05/2025 00:04:27] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 00:04:27] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 01:06:33] [WARNING] mysql_connect: no password specified
+[31/05/2025 01:06:33] [WARNING] mysql_connect: no password specified
+[31/05/2025 01:06:33] [WARNING] mysql_connect: no password specified
+[31/05/2025 01:06:34] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 01:06:34] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 06:36:25] [WARNING] mysql_connect: no password specified
+[31/05/2025 06:36:25] [WARNING] mysql_connect: no password specified
+[31/05/2025 06:36:25] [WARNING] mysql_connect: no password specified
+[31/05/2025 06:36:26] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 06:36:26] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 06:39:59] [WARNING] mysql_connect: no password specified
+[31/05/2025 06:39:59] [WARNING] mysql_connect: no password specified
+[31/05/2025 06:39:59] [WARNING] mysql_connect: no password specified
+[31/05/2025 06:39:59] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 06:39:59] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 07:39:38] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:39:38] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:39:38] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:39:38] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 07:39:38] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 07:41:19] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:41:19] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:41:19] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:41:20] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 07:41:20] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 07:42:01] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:42:01] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:42:01] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:42:02] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 07:42:02] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 07:53:04] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:53:04] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:53:04] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:53:04] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 07:53:04] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 07:57:59] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:57:59] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:57:59] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:57:59] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 07:57:59] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 07:58:46] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:58:46] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:58:46] [WARNING] mysql_connect: no password specified
+[31/05/2025 07:58:46] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 07:58:46] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:00:58] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:00:58] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:00:58] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:00:59] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:00:59] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:13:09] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:13:09] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:13:09] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:13:09] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:13:09] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:21:18] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:21:18] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:21:18] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:21:18] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:21:18] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:22:10] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:22:10] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:22:10] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:22:10] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:22:10] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:23:12] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:23:12] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:23:12] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:23:12] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:23:12] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:30:21] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:30:21] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:30:21] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:30:22] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:30:22] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:32:05] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:32:05] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:32:05] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:32:05] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:32:05] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:36:37] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:36:37] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:36:37] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:36:38] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:36:38] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:40:09] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:40:09] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:40:09] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:40:09] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:40:09] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:43:26] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:43:26] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:43:26] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:43:26] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:43:26] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[31/05/2025 08:46:04] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:46:04] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:46:04] [WARNING] mysql_connect: no password specified
+[31/05/2025 08:46:04] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[31/05/2025 08:46:04] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[02/06/2025 07:45:02] [WARNING] mysql_connect: no password specified
+[02/06/2025 07:45:06] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[02/06/2025 07:45:10] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[02/06/2025 07:45:14] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[02/06/2025 07:45:19] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[02/06/2025 07:45:19] [ERROR] mysql_close: invalid connection handle '0'
+[02/06/2025 07:45:19] [ERROR] mysql_close: invalid connection handle '0'
+[02/06/2025 07:50:35] [WARNING] mysql_connect: no password specified
+[02/06/2025 07:50:35] [WARNING] mysql_connect: no password specified
+[02/06/2025 07:50:35] [WARNING] mysql_connect: no password specified
+[02/06/2025 07:50:35] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[02/06/2025 07:50:35] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[02/06/2025 07:53:36] [WARNING] mysql_connect: no password specified
+[02/06/2025 07:53:36] [WARNING] mysql_connect: no password specified
+[02/06/2025 07:53:36] [WARNING] mysql_connect: no password specified
+[02/06/2025 07:53:36] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[02/06/2025 07:53:36] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[04/06/2025 15:04:32] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:04:32] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:04:32] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:04:32] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[04/06/2025 15:04:32] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[04/06/2025 15:07:24] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:07:24] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:07:24] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:07:24] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[04/06/2025 15:07:24] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[04/06/2025 15:09:20] [ERROR] error #1054 while executing query "SELECT `user_nome` FROM `players` WHERE `user_nome`='Mahax';": Unknown column 'user_nome' in 'field list'
+[04/06/2025 15:09:20] [ERROR] cache_get_row_count: no active cache
+[04/06/2025 15:19:48] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:19:48] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:19:48] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:19:48] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[04/06/2025 15:19:48] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[04/06/2025 15:19:53] [ERROR] error #1146 while executing query "SELECT * FROM `users` WHERE `user_nome`='Mahax' LIMIT 1;": Table 'database.users' doesn't exist
+[04/06/2025 15:19:53] [ERROR] cache_get_value_name: field 'user_nome' not found
+[04/06/2025 15:19:53] [ERROR] cache_get_value_name_int: field 'user_level' not found
+[04/06/2025 15:19:53] [ERROR] cache_get_value_name_int: field 'user_skin' not found
+[04/06/2025 15:19:53] [ERROR] cache_get_value_name_int: field 'Membro' not found
+[04/06/2025 15:26:45] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:26:45] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:26:45] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:26:45] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[04/06/2025 15:26:45] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[04/06/2025 15:26:54] [ERROR] error #1146 while executing query "SELECT * FROM `users` WHERE `user_nome`='Mahax' LIMIT 1;": Table 'database.users' doesn't exist
+[04/06/2025 15:26:54] [ERROR] cache_get_value_name_int: field 'Level' not found
+[04/06/2025 15:26:54] [ERROR] cache_get_value_name_int: field 'Skin' not found
+[04/06/2025 15:26:54] [ERROR] cache_get_value_name_int: field 'Membro' not found
+[04/06/2025 15:55:07] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:55:07] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:55:07] [WARNING] mysql_connect: no password specified
+[04/06/2025 15:55:08] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[04/06/2025 15:55:08] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[04/06/2025 16:01:37] [WARNING] mysql_connect: no password specified
+[04/06/2025 16:01:37] [WARNING] mysql_connect: no password specified
+[04/06/2025 16:01:37] [WARNING] mysql_connect: no password specified
+[04/06/2025 16:01:37] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[04/06/2025 16:01:37] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[10/06/2025 21:47:03] [WARNING] mysql_connect: no password specified
+[10/06/2025 21:47:03] [WARNING] mysql_connect: no password specified
+[10/06/2025 21:47:03] [WARNING] mysql_connect: no password specified
+[10/06/2025 21:47:04] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[10/06/2025 21:47:04] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[10/06/2025 22:15:48] [ERROR] cache_get_value_name_int: value 'NULL' is not a number
+[11/06/2025 16:01:03] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:01:03] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:01:03] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:01:03] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[11/06/2025 16:01:03] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[11/06/2025 16:14:35] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:14:35] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:14:35] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:14:35] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[11/06/2025 16:14:35] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[11/06/2025 16:19:24] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:19:24] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:19:24] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:19:24] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[11/06/2025 16:19:24] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[11/06/2025 16:26:32] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:26:32] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:26:32] [WARNING] mysql_connect: no password specified
+[11/06/2025 16:26:33] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[11/06/2025 16:26:33] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[11/06/2025 17:07:45] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:07:45] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:07:45] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:07:45] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[11/06/2025 17:07:45] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[11/06/2025 17:23:23] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:23:23] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:23:23] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:23:23] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[11/06/2025 17:23:23] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[11/06/2025 17:42:01] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:42:01] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:42:01] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:42:01] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[11/06/2025 17:42:01] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[11/06/2025 17:45:23] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:45:23] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:45:23] [WARNING] mysql_connect: no password specified
+[11/06/2025 17:45:24] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[11/06/2025 17:45:24] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[12/06/2025 01:21:35] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:21:35] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:21:35] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:21:36] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[12/06/2025 01:21:36] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[12/06/2025 01:37:49] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:37:49] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:37:49] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:37:49] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[12/06/2025 01:37:49] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[12/06/2025 01:41:03] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:41:03] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:41:03] [WARNING] mysql_connect: no password specified
+[12/06/2025 01:41:03] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[12/06/2025 01:41:03] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[12/06/2025 16:28:22] [WARNING] mysql_connect: no password specified
+[12/06/2025 16:28:22] [WARNING] mysql_connect: no password specified
+[12/06/2025 16:28:22] [WARNING] mysql_connect: no password specified
+[12/06/2025 16:28:23] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[12/06/2025 16:28:23] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[12/06/2025 16:43:21] [WARNING] mysql_connect: no password specified
+[12/06/2025 16:43:21] [WARNING] mysql_connect: no password specified
+[12/06/2025 16:43:21] [WARNING] mysql_connect: no password specified
+[12/06/2025 16:43:22] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[12/06/2025 16:43:22] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[13/06/2025 01:21:06] [WARNING] mysql_connect: no password specified
+[13/06/2025 01:21:06] [WARNING] mysql_connect: no password specified
+[13/06/2025 01:21:06] [WARNING] mysql_connect: no password specified
+[13/06/2025 01:21:06] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[13/06/2025 01:21:06] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[13/06/2025 18:42:05] [WARNING] mysql_connect: no password specified
+[13/06/2025 18:42:05] [WARNING] mysql_connect: no password specified
+[13/06/2025 18:42:05] [WARNING] mysql_connect: no password specified
+[13/06/2025 18:42:05] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[13/06/2025 18:42:05] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[15/06/2025 03:34:28] [WARNING] mysql_connect: no password specified
+[15/06/2025 03:34:28] [WARNING] mysql_connect: no password specified
+[15/06/2025 03:34:28] [WARNING] mysql_connect: no password specified
+[15/06/2025 03:34:29] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[15/06/2025 03:34:29] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[18/06/2025 04:03:50] [WARNING] mysql_connect: no password specified
+[18/06/2025 04:03:50] [WARNING] mysql_connect: no password specified
+[18/06/2025 04:03:50] [WARNING] mysql_connect: no password specified
+[18/06/2025 04:03:51] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[18/06/2025 04:03:51] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[18/06/2025 08:19:01] [WARNING] mysql_connect: no password specified
+[18/06/2025 08:19:01] [WARNING] mysql_connect: no password specified
+[18/06/2025 08:19:01] [WARNING] mysql_connect: no password specified
+[18/06/2025 08:19:01] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[18/06/2025 08:19:01] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[18/06/2025 20:25:04] [WARNING] mysql_connect: no password specified
+[18/06/2025 20:25:04] [WARNING] mysql_connect: no password specified
+[18/06/2025 20:25:04] [WARNING] mysql_connect: no password specified
+[18/06/2025 20:25:05] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[18/06/2025 20:25:05] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[18/06/2025 20:36:02] [WARNING] mysql_connect: no password specified
+[18/06/2025 20:36:02] [WARNING] mysql_connect: no password specified
+[18/06/2025 20:36:02] [WARNING] mysql_connect: no password specified
+[18/06/2025 20:36:02] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[18/06/2025 20:36:02] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[18/06/2025 22:46:07] [WARNING] mysql_connect: no password specified
+[18/06/2025 22:46:07] [WARNING] mysql_connect: no password specified
+[18/06/2025 22:46:07] [WARNING] mysql_connect: no password specified
+[18/06/2025 22:46:07] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[18/06/2025 22:46:07] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[19/06/2025 02:15:38] [WARNING] mysql_connect: no password specified
+[19/06/2025 02:15:42] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[19/06/2025 02:15:46] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[19/06/2025 02:15:50] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[19/06/2025 02:15:54] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[19/06/2025 02:15:55] [ERROR] mysql_close: invalid connection handle '0'
+[19/06/2025 02:15:55] [ERROR] mysql_close: invalid connection handle '0'
+[19/06/2025 02:16:08] [WARNING] mysql_connect: no password specified
+[19/06/2025 02:16:08] [WARNING] mysql_connect: no password specified
+[19/06/2025 02:16:08] [WARNING] mysql_connect: no password specified
+[19/06/2025 02:16:08] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[19/06/2025 02:16:08] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[19/06/2025 03:02:13] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:02:13] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:02:13] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:02:14] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[19/06/2025 03:02:14] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[19/06/2025 03:16:11] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:16:11] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:16:11] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:16:11] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[19/06/2025 03:16:11] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[19/06/2025 03:23:54] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:23:54] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:23:54] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:23:54] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[19/06/2025 03:23:54] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[19/06/2025 03:29:33] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:29:33] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:29:33] [WARNING] mysql_connect: no password specified
+[19/06/2025 03:29:34] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[19/06/2025 03:29:34] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[19/06/2025 04:10:40] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:10:40] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:10:40] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:10:41] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[19/06/2025 04:10:41] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[19/06/2025 04:25:15] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:25:15] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:25:15] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:25:15] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[19/06/2025 04:25:15] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[19/06/2025 04:29:48] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:29:48] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:29:48] [WARNING] mysql_connect: no password specified
+[19/06/2025 04:29:48] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[19/06/2025 04:29:48] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[20/06/2025 00:12:59] [WARNING] mysql_connect: no password specified
+[20/06/2025 00:12:59] [WARNING] mysql_connect: no password specified
+[20/06/2025 00:12:59] [WARNING] mysql_connect: no password specified
+[20/06/2025 00:13:00] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[20/06/2025 00:13:00] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[28/06/2025 20:40:22] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:40:40] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:40:40] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:40:40] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:40:41] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[28/06/2025 20:40:41] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[28/06/2025 20:47:38] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:47:38] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:47:38] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:47:38] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[28/06/2025 20:47:38] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[28/06/2025 20:53:17] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:53:17] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:53:17] [WARNING] mysql_connect: no password specified
+[28/06/2025 20:53:17] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[28/06/2025 20:53:17] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[28/06/2025 21:09:25] [WARNING] mysql_connect: no password specified
+[28/06/2025 21:09:25] [WARNING] mysql_connect: no password specified
+[28/06/2025 21:09:25] [WARNING] mysql_connect: no password specified
+[28/06/2025 21:09:26] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[28/06/2025 21:09:26] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[28/06/2025 21:18:06] [WARNING] mysql_connect: no password specified
+[28/06/2025 21:18:06] [WARNING] mysql_connect: no password specified
+[28/06/2025 21:18:06] [WARNING] mysql_connect: no password specified
+[28/06/2025 21:18:07] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[28/06/2025 21:18:07] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[29/06/2025 10:20:56] [WARNING] mysql_connect: no password specified
+[29/06/2025 10:20:56] [WARNING] mysql_connect: no password specified
+[29/06/2025 10:20:56] [WARNING] mysql_connect: no password specified
+[29/06/2025 10:20:57] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[29/06/2025 10:20:57] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[29/06/2025 11:08:30] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:08:30] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:08:30] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:08:31] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[29/06/2025 11:08:31] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[29/06/2025 11:14:55] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:14:55] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:14:55] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:14:55] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[29/06/2025 11:14:55] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[29/06/2025 11:23:28] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:23:28] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:23:28] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:23:29] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[29/06/2025 11:23:29] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[29/06/2025 11:40:57] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:40:57] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:40:57] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:40:58] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[29/06/2025 11:40:58] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[29/06/2025 11:45:22] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:45:22] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:45:22] [WARNING] mysql_connect: no password specified
+[29/06/2025 11:45:22] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[29/06/2025 11:45:22] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[29/06/2025 18:20:06] [WARNING] mysql_connect: no password specified
+[29/06/2025 18:20:06] [WARNING] mysql_connect: no password specified
+[29/06/2025 18:20:06] [WARNING] mysql_connect: no password specified
+[29/06/2025 18:20:06] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[29/06/2025 18:20:06] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[30/06/2025 15:59:04] [WARNING] mysql_connect: no password specified
+[30/06/2025 15:59:08] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[30/06/2025 15:59:12] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[30/06/2025 15:59:16] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[30/06/2025 15:59:21] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #2002 'Can't connect to MySQL server on 'localhost' (10061)'
+[30/06/2025 15:59:21] [ERROR] mysql_close: invalid connection handle '0'
+[30/06/2025 15:59:21] [ERROR] mysql_close: invalid connection handle '0'
+[30/06/2025 15:59:41] [WARNING] mysql_connect: no password specified
+[30/06/2025 15:59:41] [WARNING] mysql_connect: no password specified
+[30/06/2025 15:59:41] [WARNING] mysql_connect: no password specified
+[30/06/2025 15:59:41] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[30/06/2025 15:59:41] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[01/07/2025 12:36:14] [WARNING] mysql_connect: no password specified
+[01/07/2025 12:36:14] [WARNING] mysql_connect: no password specified
+[01/07/2025 12:36:14] [WARNING] mysql_connect: no password specified
+[01/07/2025 12:36:15] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[01/07/2025 12:36:15] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[01/07/2025 16:59:44] [WARNING] mysql_connect: no password specified
+[01/07/2025 16:59:44] [WARNING] mysql_connect: no password specified
+[01/07/2025 16:59:44] [WARNING] mysql_connect: no password specified
+[01/07/2025 16:59:44] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[01/07/2025 16:59:44] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[03/07/2025 18:20:11] [WARNING] mysql_connect: no password specified
+[03/07/2025 18:20:11] [WARNING] mysql_connect: no password specified
+[03/07/2025 18:20:11] [WARNING] mysql_connect: no password specified
+[03/07/2025 18:20:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[03/07/2025 18:20:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[03/07/2025 18:20:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[03/07/2025 18:20:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[03/07/2025 18:20:12] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[03/07/2025 18:20:12] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[05/07/2025 04:04:22] [WARNING] mysql_connect: no password specified
+[05/07/2025 04:04:22] [WARNING] mysql_connect: no password specified
+[05/07/2025 04:04:22] [WARNING] mysql_connect: no password specified
+[05/07/2025 04:04:22] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[05/07/2025 04:04:22] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[05/07/2025 04:04:22] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[05/07/2025 04:04:22] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[05/07/2025 04:04:22] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[05/07/2025 04:04:22] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[05/07/2025 04:47:11] [WARNING] mysql_connect: no password specified
+[05/07/2025 04:47:11] [WARNING] mysql_connect: no password specified
+[05/07/2025 04:47:11] [WARNING] mysql_connect: no password specified
+[05/07/2025 04:47:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[05/07/2025 04:47:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[05/07/2025 04:47:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[05/07/2025 04:47:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[05/07/2025 04:47:12] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[05/07/2025 04:47:12] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 15:23:16] [WARNING] mysql_connect: no password specified
+[08/07/2025 15:55:23] [WARNING] mysql_connect: no password specified
+[08/07/2025 15:55:23] [WARNING] mysql_connect: no password specified
+[08/07/2025 15:55:23] [WARNING] mysql_connect: no password specified
+[08/07/2025 15:55:23] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 15:55:23] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 15:55:23] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 15:55:23] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 15:55:24] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 15:55:24] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 16:16:41] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:16:41] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:16:41] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:16:41] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:16:41] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:16:41] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:16:41] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:16:41] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 16:16:41] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 16:18:26] [ERROR] error #1146 while executing query "INSERT INTO `Admin`(`data`, `log`) VALUES(1752002306, '[08/07/2025 - 16:18:26] - wh0rty pegou Fundador pelo comando seguro.');": Table 'logs.admin' doesn't exist
+[08/07/2025 16:25:35] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:25:35] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:25:35] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:25:35] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:25:35] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:25:35] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:25:35] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:25:35] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 16:25:35] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 16:28:22] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:28:22] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:28:22] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:28:22] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:28:22] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:28:22] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:28:22] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:28:22] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 16:28:22] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 16:31:51] [ERROR] error #1146 while executing query "INSERT INTO `Admin`(`data`, `log`) VALUES(1752003111, '[08/07/2025 - 16:31:51] - wh0rty pegou Fundador pelo comando seguro.');": Table 'logs.admin' doesn't exist
+[08/07/2025 16:38:11] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:38:11] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:38:11] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:38:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:38:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:38:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:38:11] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:38:12] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 16:38:12] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 16:49:35] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:49:35] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:49:35] [WARNING] mysql_connect: no password specified
+[08/07/2025 16:49:35] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:49:35] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:49:35] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:49:35] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 16:49:35] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 16:49:35] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:23:49] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:23:49] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:23:49] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:23:49] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:23:49] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:23:49] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:23:49] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:23:50] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:23:50] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:30:00] [ERROR] error #1146 while executing query "INSERT INTO `Admin`(`data`, `log`) VALUES(1752006600, '[08/07/2025 - 17:30:00] - wh0rty pegou Fundador pelo comando seguro.');": Table 'logs.admin' doesn't exist
+[08/07/2025 17:32:39] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:32:39] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:32:39] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:32:39] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:32:39] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:32:39] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:32:39] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:32:40] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:32:40] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:33:23] [ERROR] error #1146 while executing query "INSERT INTO `Admin`(`data`, `log`) VALUES(1752006803, '[08/07/2025 - 17:33:23] - wh0rty pegou Fundador pelo comando seguro.');": Table 'logs.admin' doesn't exist
+[08/07/2025 17:35:53] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:35:53] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:35:53] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:35:53] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:35:53] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:35:53] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:35:53] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:35:54] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:35:54] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:37:17] [ERROR] error #1146 while executing query "INSERT INTO `Admin`(`data`, `log`) VALUES(1752007037, '[08/07/2025 - 17:37:17] - wh0rty pegou Fundador pelo comando seguro.');": Table 'logs.admin' doesn't exist
+[08/07/2025 17:40:06] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:40:06] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:40:06] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:40:06] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:40:06] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:40:06] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:40:06] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:40:07] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:40:07] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:40:07] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:40:07] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:40:07] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:40:07] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:40:07] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:40:07] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:40:07] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:40:07] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:40:07] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:44:01] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:44:01] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:44:01] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:44:01] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:44:01] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:44:01] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:44:01] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:44:01] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:44:01] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:50:25] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:50:25] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:50:26] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:50:26] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:50:26] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:50:26] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:50:26] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:50:26] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:50:26] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:55:43] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:55:43] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:55:43] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:55:43] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:55:43] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:55:43] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:55:43] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:55:43] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:55:43] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[08/07/2025 17:57:44] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:57:44] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:57:44] [WARNING] mysql_connect: no password specified
+[08/07/2025 17:57:44] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:57:44] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:57:44] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:57:44] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[08/07/2025 17:57:45] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[08/07/2025 17:57:45] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[16/07/2025 23:17:46] [WARNING] mysql_connect: no password specified
+[16/07/2025 23:17:46] [WARNING] mysql_connect: no password specified
+[16/07/2025 23:17:46] [WARNING] mysql_connect: no password specified
+[16/07/2025 23:17:46] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[16/07/2025 23:17:46] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[16/07/2025 23:17:46] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[16/07/2025 23:17:46] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[16/07/2025 23:17:47] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[16/07/2025 23:17:47] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[18/07/2025 20:25:49] [WARNING] mysql_connect: no password specified
+[18/07/2025 20:25:49] [WARNING] mysql_connect: no password specified
+[18/07/2025 20:25:49] [WARNING] mysql_connect: no password specified
+[18/07/2025 20:25:49] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[18/07/2025 20:25:49] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[18/07/2025 20:25:49] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[18/07/2025 20:25:49] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'music''
+[18/07/2025 20:25:50] [ERROR] mysql_tquery: callback error: callback "CarregarTickets" does not exist
+[18/07/2025 20:25:50] [ERROR] error #1146 while executing query "SELECT * FROM `hostname`;": Table 'database.hostname' doesn't exist
+[18/07/2025 20:31:05] [ERROR] error #1146 while executing query "INSERT INTO `Admin`(`data`, `log`) VALUES(1752881465, '[18/07/2025 - 20:31:05] - wh0rty pegou Fundador pelo comando seguro.');": Table 'logs.admin' doesn't exist

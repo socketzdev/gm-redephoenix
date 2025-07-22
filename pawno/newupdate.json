@@ -1,0 +1,109 @@
+{
+	"defines":
+	{
+	},
+	"replacements":
+	[
+		{
+			"description": "Alterar o nome `PlayerTextDrawColor`",
+			"from": "PlayerTextDrawColor",
+			"to": "PlayerTextDrawColour"
+		},
+		{
+			"description": "Alterar o nome `PlayerTextDrawBackgroundColor`",
+			"from": "PlayerTextDrawBackgroundColor",
+			"to": "PlayerTextDrawBackgroundColour"
+		},
+		{
+			"description": "Alterar o nome `PlayerTextDrawBoxColor`",
+			"from": "PlayerTextDrawBoxColor",
+			"to": "PlayerTextDrawBoxColour"
+		},
+		{
+			"description": "Alterar o nome `SendClientMessageEx`",
+			"from": "SendClientMessageEx",
+			"to": "SendClientMessage"
+		},
+		{
+			"description": "Alterar o nome `PlayerTextDrawSetPreviewVehCol`",
+			"from": "PlayerTextDrawSetPreviewVehCol",
+			"to": "PlayerTextDrawSetPreviewVehicleColours"
+		},
+		{
+			"description": "Alterar o nome `TextDrawColor`",
+			"from": "TextDrawColor",
+			"to": "TextDrawColour"
+		},
+		{
+			"description": "Alterar o nome `TextDrawBackgroundColor`",
+			"from": "TextDrawBackgroundColor",
+			"to": "TextDrawBackgroundColour"
+		},
+		{
+			"description": "Add enums to `ApplyAnimation`",
+			"from": "((?&prefix))ApplyAnimation\\s*+\\(((?:(?&expression),){8})\\s*+(((?&expression)))\\s*+(?:(0)|(1)|(2)|((?&expression)))\\s*+([,)])",
+			"to": "$1ApplyAnimation($2 $3${4:+SYNC_NONE:${5:+SYNC_ALL:${6:+SYNC_OTHER:$7}}}$8"
+		},
+		{
+			"description": "Add enums to `PlayerTextDrawSetShadow`",
+			"from": "((?&prefix))PlayerTextDrawSetShadow\\s*+\\(((?:(?&expression),){2})\\s*+(?:(0)|(1)|((?&expression)))\\s*+([,)])",
+			"to": "$1PlayerTextDrawSetShadow($2 ${3:+false:${4:+true:$5}}$6"
+		},
+		{
+			"description": "Add enums to `PlayerTextDrawSetProportional`",
+			"from": "((?&prefix))PlayerTextDrawSetProportional\\s*+\\(((?:(?&expression),){2})\\s*+(?:(0)|(1)|((?&expression)))\\s*+([,)])",
+			"to": "$1PlayerTextDrawSetProportional($2 ${3:+false:${4:+true:$5}}$6"
+		},
+		{
+			"description": "Add enums to `PlayerTextDrawAlignment`",
+			"from": "((?&prefix))PlayerTextDrawAlignment\\s*+\\(((?:(?&expression),){2})\\s*+(?:(0)|(1)|(2)|(2)|(3)|((?&expression)))\\s*+([,)])",
+			"to": "$1PlayerTextDrawAlignment($2 ${3:+TEXT_DRAW_ALIGN_NONE:${4:+TEXT_DRAW_ALIGN_LEFT:${5:+TEXT_DRAW_ALIGN_CENTRE:${6:+TEXT_DRAW_ALIGN_CENTER:${7:+TEXT_DRAW_ALIGN_RIGHT:$8}}}}}$9"
+		},
+		{
+			"description": "Add enums to `TextDrawAlignment`",
+			"from": "((?&prefix))TextDrawAlignment\\s*+\\(((?:(?&expression),))\\s*+(?:(0)|(1)|(2)|(2)|(3)|((?&expression)))\\s*+([,)])",
+			"to": "$1TextDrawAlignment($2 ${3:+TEXT_DRAW_ALIGN_NONE:${4:+TEXT_DRAW_ALIGN_LEFT:${5:+TEXT_DRAW_ALIGN_CENTRE:${6:+TEXT_DRAW_ALIGN_CENTER:${7:+TEXT_DRAW_ALIGN_RIGHT:$8}}}}}$9"
+		},
+		{
+			"description": "Add enums to `PlayerTextDrawUseBox`",
+			"from": "((?&prefix))PlayerTextDrawUseBox\\s*+\\(((?:(?&expression),){2})\\s*+(?:(0)|(1)|((?&expression)))\\s*+([,)])",
+			"to": "$1PlayerTextDrawUseBox($2 ${3:+false:${4:+true:$5}}$6"
+		},
+		{
+			"description": "Add enums to `TextDrawSetShadow`",
+			"from": "((?&prefix))TextDrawSetShadow\\s*+\\(((?&expression),)\\s*+(?:(0)|(1)|((?&expression)))\\s*+([,)])",
+			"to": "$1TextDrawSetShadow($2 ${3:+false:${4:+true:$5}}$6"
+		},
+		{
+			"description": "Add enums to `PlayerTextDrawSetSelectable`",
+			"from": "((?&prefix))PlayerTextDrawSetSelectable\\s*+\\(((?:(?&expression),){2})\\s*+(?:(0)|(1)|((?&expression)))\\s*+([,)])",
+			"to": "$1PlayerTextDrawSetSelectable($2 ${3:+false:${4:+true:$5}}$6"
+		},
+		{
+			"description": "Add enums to `TextDrawSetSelectable`",
+			"from": "((?&prefix))TextDrawSetSelectable\\s*+\\(((?&expression),)\\s*+(?:(0)|(1)|((?&expression)))\\s*+([,)])",
+			"to": "$1TextDrawSetSelectable($2 ${3:+false:${4:+true:$5}}$6"
+		},
+		{
+			"description": "Add enums to `TextDrawSetProportional`",
+			"from": "((?&prefix))TextDrawSetProportional\\s*+\\(((?&expression),)\\s*+(?:(0)|(1)|((?&expression)))\\s*+([,)])",
+			"to": "$1TextDrawSetProportional($2 ${3:+false:${4:+true:$5}}$6"
+		},
+		{
+			"description": "Add enums to `TextDrawUseBox`",
+			"from": "((?&prefix))TextDrawUseBox\\s*+\\(((?&expression),)\\s*+(?:(0)|(1)|((?&expression)))\\s*+([,)])",
+			"to": "$1TextDrawUseBox($2 ${3:+false:${4:+true:$5}}$6"
+		},
+		{
+			"description": "Alterar o nome `TextDrawBoxColor`",
+			"from": "TextDrawBoxColor",
+			"to": "TextDrawBoxColour"
+		},
+		{
+			"description": "Add enums to `PlayerTextDrawFont`",
+			"from": "((?&prefix))PlayerTextDrawFont\\s*+\\(((?:(?&expression),){2})\\s*+(?:(0)|(1)|(2)|(3)|(4)|(5)|((?&expression)))\\s*+([,)])",
+			"to": "$1PlayerTextDrawFont($2 ${3:+TEXT_DRAW_FONT_0:${4:+TEXT_DRAW_FONT_1:${5:+TEXT_DRAW_FONT_2:${6:+TEXT_DRAW_FONT_3:${7:+TEXT_DRAW_FONT_SPRITE_DRAW:${8:+TEXT_DRAW_FONT_MODEL_PREVIEW:$9}}}}}}$10"
+		}
+	]
+}
+

@@ -1,0 +1,218 @@
+stock CreateInventoryBoxPlayer(playerid, index)
+{
+	if(GetPVarInt(playerid, "isInventoryBox2HudVisible") || index >= 20)
+		return false;
+
+	SetPVarInt(playerid, "isInventoryBox2HudVisible", 1);
+
+	invMenu[playerid][0] = CreatePlayerTextDraw(playerid,  X - 13.8125, Y + 12.75, "particle:shad_bike");
+	PlayerTextDrawFont(playerid, invMenu[playerid][0], TEXT_DRAW_FONT_SPRITE_DRAW);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][0], 0.600000, 2.000000);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][0], 10.625000, 91.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][0], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][0], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][0], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][0], 112);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][0], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][0], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][0], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][0], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][0], false);
+
+	invMenu[playerid][1] = CreatePlayerTextDraw(playerid, X + 28.6875, Y + 12.75, "particle:shad_bike");
+	PlayerTextDrawFont(playerid, invMenu[playerid][1], TEXT_DRAW_FONT_SPRITE_DRAW);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][1], 0.600000, 2.000000);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][1], 10.625000, 91.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][1], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][1], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][1], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][1], 112);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][1], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][1], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][1], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][1], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][1], false);
+
+	invMenu[playerid][2] = CreatePlayerTextDraw(playerid, X + 35.299987, Y + 14.25, "usebox");
+	PlayerTextDrawFont(playerid, invMenu[playerid][2], TEXT_DRAW_FONT_1);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][2], 0.000000, 9.579825);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][2], X - 10, 38.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][2], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][2], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][2], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][2], -1);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][2], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][2], 170);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][2], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][2], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][2], false);
+
+	invMenu[playerid][3] = CreatePlayerTextDraw(playerid, X - 7.25, Y + 14, "LD_SPAC:WHITE");
+	PlayerTextDrawFont(playerid, invMenu[playerid][3], TEXT_DRAW_FONT_SPRITE_DRAW);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][3], 0.600000, 2.000000);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][3], 40.000000, 13.333333);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][3], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][3], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][3], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][3], 858993663);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][3], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][3], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][3], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][3], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][3], true);
+
+	invMenu[playerid][4] = CreatePlayerTextDraw(playerid, X + 12.75, Y + 16.572998, "USAR");
+	PlayerTextDrawFont(playerid, invMenu[playerid][4], TEXT_DRAW_FONT_1);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][4], 0.159033, 0.818732);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][4], 400.000000, 17.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][4], 0);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][4], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][4], TEXT_DRAW_ALIGN_CENTRE);
+	PlayerTextDrawColour(playerid, invMenu[playerid][4], -858993409);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][4], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][4], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][4], false);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][4], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][4], false);
+
+	invMenu[playerid][5] = CreatePlayerTextDraw(playerid, X - 7.25, Y + 28.583344, "LD_SPAC:WHITE");
+	PlayerTextDrawFont(playerid, invMenu[playerid][5], TEXT_DRAW_FONT_SPRITE_DRAW);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][5], 0.600000, 2.000000);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][5], 40.000000, 13.333333);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][5], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][5], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][5], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][5], 858993663);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][5], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][5], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][5], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][5], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][5], true);
+
+	invMenu[playerid][6] = CreatePlayerTextDraw(playerid,  X + 12.75, Y + 31.156342, "JUNTAR");
+	PlayerTextDrawFont(playerid, invMenu[playerid][6], TEXT_DRAW_FONT_1);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][6], 0.159033, 0.818732);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][6], 400.000000, 17.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][6], 0);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][6], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][6], TEXT_DRAW_ALIGN_CENTRE);
+	PlayerTextDrawColour(playerid, invMenu[playerid][6], -858993409);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][6], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][6], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][6], false);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][6], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][6], false);
+
+	invMenu[playerid][7] = CreatePlayerTextDraw(playerid, X - 7.25, Y + 43.166657, "LD_SPAC:WHITE");
+	PlayerTextDrawFont(playerid, invMenu[playerid][7], TEXT_DRAW_FONT_SPRITE_DRAW);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][7], 0.600000, 2.000000);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][7], 40.000000, 13.333333);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][7], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][7], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][7], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][7], 858993663);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][7], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][7], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][7], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][7], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][7], true);
+
+	invMenu[playerid][8] = CreatePlayerTextDraw(playerid, X + 12.75, Y + 45.739655, "MOVER");
+	PlayerTextDrawFont(playerid, invMenu[playerid][8], TEXT_DRAW_FONT_1);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][8], 0.159033, 0.818732);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][8], 400.000000, 17.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][8], 0);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][8], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][8], TEXT_DRAW_ALIGN_CENTRE);
+	PlayerTextDrawColour(playerid, invMenu[playerid][8], -858993409);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][8], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][8], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][8], false);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][8], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][8], false);
+
+	invMenu[playerid][9] = CreatePlayerTextDraw(playerid, X - 7.25, Y + 57.75, "LD_SPAC:WHITE");
+	PlayerTextDrawFont(playerid, invMenu[playerid][9], TEXT_DRAW_FONT_SPRITE_DRAW);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][9], 0.600000, 2.000000);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][9], 40.000000, 13.333333);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][9], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][9], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][9], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][9], 858993663);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][9], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][9], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][9], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][9], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][9], true);
+
+	invMenu[playerid][10] = CreatePlayerTextDraw(playerid, X + 12.75, Y + 60.322998, "SEPARAR");
+	PlayerTextDrawFont(playerid, invMenu[playerid][10], TEXT_DRAW_FONT_1);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][10], 0.159033, 0.818732);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][10], 400.000000, 17.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][10], 0);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][10], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][10], TEXT_DRAW_ALIGN_CENTRE);
+	PlayerTextDrawColour(playerid, invMenu[playerid][10], -858993409);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][10], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][10], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][10], false);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][10], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][10], false);
+
+	invMenu[playerid][11] = CreatePlayerTextDraw(playerid, X - 7.25, Y + 72,333343, "LD_SPAC:WHITE");
+	PlayerTextDrawFont(playerid, invMenu[playerid][11], TEXT_DRAW_FONT_SPRITE_DRAW);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][11], 0.600000, 2.000000);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][11], 40.000000, 13.333333);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][11], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][11], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][11], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][11], 858993663);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][11], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][11], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][11], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][11], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][11], true);
+
+	invMenu[playerid][12] = CreatePlayerTextDraw(playerid, X + 12.75, Y + 74,906341, "DROPAR");
+	PlayerTextDrawFont(playerid, invMenu[playerid][12], TEXT_DRAW_FONT_1);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][12], 0.159033, 0.818732);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][12], 400.000000, 17.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][12], 0);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][12], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][12], TEXT_DRAW_ALIGN_CENTRE);
+	PlayerTextDrawColour(playerid, invMenu[playerid][12], -858993409);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][12], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][12], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][12], false);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][12], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][12], false);
+
+	invMenu[playerid][13] = CreatePlayerTextDraw(playerid, X - 7.25, X + 86.916686, "LD_SPAC:WHITE");
+	PlayerTextDrawFont(playerid, invMenu[playerid][13], TEXT_DRAW_FONT_SPRITE_DRAW);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][13], 0.600000, 2.000000);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][13], 40.000000, 13.333333);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][13], 1);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][13], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][13], TEXT_DRAW_ALIGN_LEFT);
+	PlayerTextDrawColour(playerid, invMenu[playerid][13], -1539424513);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][13], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][13], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][13], true);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][13], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][13], true);
+
+	invMenu[playerid][14] = CreatePlayerTextDraw(playerid, X + 12.75, Y + 89,489684, "FECHAR");
+	PlayerTextDrawFont(playerid, invMenu[playerid][14], TEXT_DRAW_FONT_1);
+	PlayerTextDrawLetterSize(playerid, invMenu[playerid][14], 0.159033, 0.818732);
+	PlayerTextDrawTextSize(playerid, invMenu[playerid][14], 400.000000, 17.000000);
+	PlayerTextDrawSetOutline(playerid, invMenu[playerid][14], 0);
+	PlayerTextDrawSetShadow(playerid, invMenu[playerid][14], false);
+	PlayerTextDrawAlignment(playerid, invMenu[playerid][14], TEXT_DRAW_ALIGN_CENTRE);
+	PlayerTextDrawColour(playerid, invMenu[playerid][14], -858993409);
+	PlayerTextDrawBackgroundColour(playerid, invMenu[playerid][14], 255);
+	PlayerTextDrawBoxColour(playerid, invMenu[playerid][14], 50);
+	PlayerTextDrawUseBox(playerid, invMenu[playerid][14], false);
+	PlayerTextDrawSetProportional(playerid, invMenu[playerid][14], true);
+	PlayerTextDrawSetSelectable(playerid, invMenu[playerid][14], false);
+	return 1;
+}

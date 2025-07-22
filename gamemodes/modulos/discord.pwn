@@ -1,0 +1,31 @@
+#include <YSI_Coding\y_hooks>
+new GetOrgCor[MAX_ORGS] =
+{
+    COR_BRANCO,
+    COR_PM,
+    COR_BOPE,
+    COR_EXERCITO,
+    COR_MEDICOS,
+    COR_AZTECAS,
+    COR_TALIBAN,
+    COR_GOVERNO,
+    COR_HITMAN,
+    COR_REPORTER,
+    COR_RUSSA,
+    COR_PCC,
+    COR_ROTA,
+    COR_GATE,
+    COR_DETRAN,
+    COR_GROOVE,
+    COR_ALQAEDA,
+    COR_PC,
+    COR_BALLAS,
+    COR_VAGOS,
+    COR_YAKUZA,
+    COR_SONS,
+    COR_CN,
+    COR_CV,
+    COR_MAYANS,
+	COR_PF,
+	COR_TRIAD
+};
